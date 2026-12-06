@@ -37,12 +37,12 @@
 <body>
     <div class="container">
         <h1>NVIDIA NIM 免費模型對照表</h1>
-        <p class="subtitle">資料來源：<a href="https://integrate.api.nvidia.com/v1/models" target="_blank">NVIDIA NIM Public Models API</a> | 更新時間：2026-12-05 03:50 UTC</p>
+        <p class="subtitle">資料來源：<a href="https://integrate.api.nvidia.com/v1/models" target="_blank">NVIDIA NIM Public Models API</a> | 更新時間：2026-12-06 03:46 UTC</p>
 
         <div class="stats">
-            <div class="stat">總模型數：<strong>31</strong></div>
+            <div class="stat">總模型數：<strong>32</strong></div>
             <div class="stat">免費託管端點：<strong>20</strong></div>
-            <div class="stat">可下載自架：<strong>11</strong></div>
+            <div class="stat">可下載自架：<strong>12</strong></div>
             <div class="stat">已移除免費端點：<strong>0</strong></div>
         </div>
 
@@ -52,7 +52,7 @@
             <button class="filter-btn" data-filter="downloadable">可下載自架</button>
             <button class="filter-btn" data-filter="deprecated_free">已移除免費端點</button>
             <button class="filter-btn" data-filter="cat:chat">chat</button><button class="filter-btn" data-filter="cat:coding">coding</button><button class="filter-btn" data-filter="cat:embedding">embedding</button><button class="filter-btn" data-filter="cat:reasoning">reasoning</button><button class="filter-btn" data-filter="cat:vision-language">vision-language</button>
-            <button class="filter-btn" data-filter="prov:bigcode">bigcode</button><button class="filter-btn" data-filter="prov:fastino">fastino</button><button class="filter-btn" data-filter="prov:google">google</button><button class="filter-btn" data-filter="prov:minimaxai">minimaxai</button><button class="filter-btn" data-filter="prov:mistralai">mistralai</button><button class="filter-btn" data-filter="prov:moonshotai">moonshotai</button><button class="filter-btn" data-filter="prov:nvidia">nvidia</button><button class="filter-btn" data-filter="prov:poolside">poolside</button><button class="filter-btn" data-filter="prov:snowflake">snowflake</button><button class="filter-btn" data-filter="prov:stepfun-ai">stepfun-ai</button><button class="filter-btn" data-filter="prov:thinkingmachines">thinkingmachines</button><button class="filter-btn" data-filter="prov:z-ai">z-ai</button>
+            <button class="filter-btn" data-filter="prov:bigcode">bigcode</button><button class="filter-btn" data-filter="prov:fastino">fastino</button><button class="filter-btn" data-filter="prov:google">google</button><button class="filter-btn" data-filter="prov:minimaxai">minimaxai</button><button class="filter-btn" data-filter="prov:mistralai">mistralai</button><button class="filter-btn" data-filter="prov:moonshotai">moonshotai</button><button class="filter-btn" data-filter="prov:nvidia">nvidia</button><button class="filter-btn" data-filter="prov:perplexity-ai">perplexity-ai</button><button class="filter-btn" data-filter="prov:poolside">poolside</button><button class="filter-btn" data-filter="prov:snowflake">snowflake</button><button class="filter-btn" data-filter="prov:stepfun-ai">stepfun-ai</button><button class="filter-btn" data-filter="prov:thinkingmachines">thinkingmachines</button><button class="filter-btn" data-filter="prov:z-ai">z-ai</button>
         </div>
 
         <table id="modelsTable">
@@ -431,6 +431,18 @@
             <td>embedding</td>
             <td>Nvclip from nvidia</td>
             <td><a href="https://build.nvidia.com/nvidia/nvclip" target="_blank">開啟</a></td>
+        </tr>
+        <tr data-tier="downloadable" data-category="chat" data-provider="perplexity-ai">
+            <td><code>perplexity-ai/pplx-decider-v1.3</code></td>
+            <td>Pplx Decider V1.3</td>
+            <td>perplexity-ai</td>
+            <td><span class="badge downloadable">🔵 可下載自架</span> </td>
+            <td>chat</td>
+            <td>—</td>
+            <td>text</td>
+            <td>—</td>
+            <td>Pplx Decider V1.3 from perplexity-ai</td>
+            <td><a href="https://build.nvidia.com/perplexity-ai/pplx-decider-v1.3" target="_blank">開啟</a></td>
         </tr>
         <tr data-tier="downloadable" data-category="chat" data-provider="thinkingmachines">
             <td><code>thinkingmachines/inkling-2-small</code></td>

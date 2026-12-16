@@ -37,12 +37,12 @@
 <body>
     <div class="container">
         <h1>NVIDIA NIM 免費模型對照表</h1>
-        <p class="subtitle">資料來源：<a href="https://integrate.api.nvidia.com/v1/models" target="_blank">NVIDIA NIM Public Models API</a> | 更新時間：2026-12-15 04:23 UTC</p>
+        <p class="subtitle">資料來源：<a href="https://integrate.api.nvidia.com/v1/models" target="_blank">NVIDIA NIM Public Models API</a> | 更新時間：2026-12-16 03:29 UTC</p>
 
         <div class="stats">
-            <div class="stat">總模型數：<strong>34</strong></div>
-            <div class="stat">免費託管端點：<strong>20</strong></div>
-            <div class="stat">可下載自架：<strong>14</strong></div>
+            <div class="stat">總模型數：<strong>33</strong></div>
+            <div class="stat">免費託管端點：<strong>18</strong></div>
+            <div class="stat">可下載自架：<strong>15</strong></div>
             <div class="stat">已移除免費端點：<strong>0</strong></div>
         </div>
 
@@ -52,7 +52,7 @@
             <button class="filter-btn" data-filter="downloadable">可下載自架</button>
             <button class="filter-btn" data-filter="deprecated_free">已移除免費端點</button>
             <button class="filter-btn" data-filter="cat:chat">chat</button><button class="filter-btn" data-filter="cat:coding">coding</button><button class="filter-btn" data-filter="cat:embedding">embedding</button><button class="filter-btn" data-filter="cat:reasoning">reasoning</button><button class="filter-btn" data-filter="cat:vision-language">vision-language</button>
-            <button class="filter-btn" data-filter="prov:bigcode">bigcode</button><button class="filter-btn" data-filter="prov:fastino">fastino</button><button class="filter-btn" data-filter="prov:google">google</button><button class="filter-btn" data-filter="prov:minimaxai">minimaxai</button><button class="filter-btn" data-filter="prov:mistralai">mistralai</button><button class="filter-btn" data-filter="prov:moonshotai">moonshotai</button><button class="filter-btn" data-filter="prov:nvidia">nvidia</button><button class="filter-btn" data-filter="prov:perplexity-ai">perplexity-ai</button><button class="filter-btn" data-filter="prov:poolside">poolside</button><button class="filter-btn" data-filter="prov:qwen">qwen</button><button class="filter-btn" data-filter="prov:snowflake">snowflake</button><button class="filter-btn" data-filter="prov:stepfun-ai">stepfun-ai</button><button class="filter-btn" data-filter="prov:thinkingmachines">thinkingmachines</button><button class="filter-btn" data-filter="prov:z-ai">z-ai</button>
+            <button class="filter-btn" data-filter="prov:bigcode">bigcode</button><button class="filter-btn" data-filter="prov:fastino">fastino</button><button class="filter-btn" data-filter="prov:google">google</button><button class="filter-btn" data-filter="prov:minimaxai">minimaxai</button><button class="filter-btn" data-filter="prov:moonshotai">moonshotai</button><button class="filter-btn" data-filter="prov:nvidia">nvidia</button><button class="filter-btn" data-filter="prov:perplexity-ai">perplexity-ai</button><button class="filter-btn" data-filter="prov:poolside">poolside</button><button class="filter-btn" data-filter="prov:qwen">qwen</button><button class="filter-btn" data-filter="prov:snowflake">snowflake</button><button class="filter-btn" data-filter="prov:stepfun-ai">stepfun-ai</button><button class="filter-btn" data-filter="prov:thinkingmachines">thinkingmachines</button><button class="filter-btn" data-filter="prov:z-ai">z-ai</button>
         </div>
 
         <table id="modelsTable">
@@ -120,18 +120,6 @@
             <td>Minimax M3.1 Flash from minimaxai</td>
             <td><a href="https://build.nvidia.com/minimaxai/minimax-m3.1-flash" target="_blank">開啟</a></td>
         </tr>
-        <tr data-tier="free_endpoint" data-category="chat" data-provider="mistralai">
-            <td><code>mistralai/mistral-large-4-1t-a52b</code></td>
-            <td>Mistral Large 4 1T A52B</td>
-            <td>mistralai</td>
-            <td><span class="badge free_endpoint">🟢 免費託管端點</span> </td>
-            <td>chat</td>
-            <td>—</td>
-            <td>text, image</td>
-            <td>tools, coding, reasoning, structured_output</td>
-            <td>Mistral Large 4 1T A52B from mistralai</td>
-            <td><a href="https://build.nvidia.com/mistralai/mistral-large-4-1t-a52b" target="_blank">開啟</a></td>
-        </tr>
         <tr data-tier="free_endpoint" data-category="vision-language" data-provider="moonshotai">
             <td><code>moonshotai/kimi-k3.1-pro</code></td>
             <td>Kimi K3.1 Pro</td>
@@ -191,18 +179,6 @@
             <td>tools, coding, reasoning, structured_output</td>
             <td>Nemotron 3.5 Bolt E4B from nvidia</td>
             <td><a href="https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b" target="_blank">開啟</a></td>
-        </tr>
-        <tr data-tier="free_endpoint" data-category="chat" data-provider="nvidia">
-            <td><code>nvidia/nemotron-3.5-content-safety</code></td>
-            <td>Nemotron 3.5 Content Safety</td>
-            <td>nvidia</td>
-            <td><span class="badge free_endpoint">🟢 免費託管端點</span> </td>
-            <td>chat</td>
-            <td>—</td>
-            <td>text</td>
-            <td>—</td>
-            <td>Nemotron 3.5 Content Safety from nvidia</td>
-            <td><a href="https://build.nvidia.com/nvidia/nemotron-3.5-content-safety" target="_blank">開啟</a></td>
         </tr>
         <tr data-tier="free_endpoint" data-category="embedding" data-provider="nvidia">
             <td><code>nvidia/nemotron-3.5-embed-1b</code></td>
@@ -407,6 +383,18 @@
             <td>embedding</td>
             <td>Llama 3.2 Nv Embedqa 1B V1 from nvidia</td>
             <td><a href="https://build.nvidia.com/nvidia/llama-3.2-nv-embedqa-1b-v1" target="_blank">開啟</a></td>
+        </tr>
+        <tr data-tier="downloadable" data-category="chat" data-provider="nvidia">
+            <td><code>nvidia/nemotron-3.5-decision-8b</code></td>
+            <td>Nemotron 3.5 Decision 8B</td>
+            <td>nvidia</td>
+            <td><span class="badge downloadable">🔵 可下載自架</span> </td>
+            <td>chat</td>
+            <td>—</td>
+            <td>text</td>
+            <td>—</td>
+            <td>Nemotron 3.5 Decision 8B from nvidia</td>
+            <td><a href="https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b" target="_blank">開啟</a></td>
         </tr>
         <tr data-tier="downloadable" data-category="embedding" data-provider="nvidia">
             <td><code>nvidia/nv-embedqa-mistral-7b-v2</code></td>

@@ -3,7 +3,7 @@
     "source": "NVIDIA NIM API Catalog",
     "api_url": "https://integrate.api.nvidia.com/v1/models",
     "catalog_url": "https://build.nvidia.com",
-    "updated_at": "2026-12-25T09:41:24.523518+00:00",
+    "updated_at": "2026-12-26T09:15:31.942917+00:00",
     "total_models": 33,
     "free_endpoint_count": 18,
     "downloadable_count": 15,
@@ -32,7 +32,7 @@
       "catalog_url": "https://build.nvidia.com/bigcode/starcoder2-15b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523353+00:00"
+      "last_updated": "2026-12-26T09:15:31.942657+00:00"
     },
     {
       "id": "fastino/gliner2-pii",
@@ -55,7 +55,7 @@
       "catalog_url": "https://build.nvidia.com/fastino/gliner2-pii",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523372+00:00"
+      "last_updated": "2026-12-26T09:15:31.942684+00:00"
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -78,7 +78,7 @@
       "catalog_url": "https://build.nvidia.com/google/gemma-3-12b-it",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523378+00:00"
+      "last_updated": "2026-12-26T09:15:31.942694+00:00"
     },
     {
       "id": "minimaxai/minimax-m3.1-flash",
@@ -104,7 +104,7 @@
       "catalog_url": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523387+00:00"
+      "last_updated": "2026-12-26T09:15:31.942710+00:00"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -130,7 +130,7 @@
       "catalog_url": "https://build.nvidia.com/moonshotai/kimi-k3.1-pro",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523392+00:00"
+      "last_updated": "2026-12-26T09:15:31.942719+00:00"
     },
     {
       "id": "nvidia/cosmos-reason2-8b",
@@ -155,7 +155,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/cosmos-reason2-8b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523407+00:00"
+      "last_updated": "2026-12-26T09:15:31.942743+00:00"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -182,7 +182,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523437+00:00"
+      "last_updated": "2026-12-26T09:15:31.942788+00:00"
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -207,7 +207,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523440+00:00"
+      "last_updated": "2026-12-26T09:15:31.942793+00:00"
     },
     {
       "id": "nvidia/nemotron-3.5-bolt-e4b",
@@ -232,7 +232,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523443+00:00"
+      "last_updated": "2026-12-26T09:15:31.942799+00:00"
     },
     {
       "id": "nvidia/nemotron-3.5-embed-1b",
@@ -254,7 +254,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3.5-embed-1b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523453+00:00"
+      "last_updated": "2026-12-26T09:15:31.942813+00:00"
     },
     {
       "id": "nvidia/nemotron-3.5-embed-8b",
@@ -276,7 +276,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3.5-embed-8b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523456+00:00"
+      "last_updated": "2026-12-26T09:15:31.942818+00:00"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -301,7 +301,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523461+00:00"
+      "last_updated": "2026-12-26T09:15:31.942826+00:00"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -327,7 +327,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523466+00:00"
+      "last_updated": "2026-12-26T09:15:31.942834+00:00"
     },
     {
       "id": "nvidia/riva-translate-4b-instruct-v2",
@@ -349,7 +349,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/riva-translate-4b-instruct-v2",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523476+00:00"
+      "last_updated": "2026-12-26T09:15:31.942851+00:00"
     },
     {
       "id": "poolside/laguna-xs-2.1",
@@ -374,7 +374,7 @@
       "catalog_url": "https://build.nvidia.com/poolside/laguna-xs-2.1",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523483+00:00"
+      "last_updated": "2026-12-26T09:15:31.942862+00:00"
     },
     {
       "id": "snowflake/arctic-embed-l",
@@ -396,7 +396,7 @@
       "catalog_url": "https://build.nvidia.com/snowflake/arctic-embed-l",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523491+00:00"
+      "last_updated": "2026-12-26T09:15:31.942874+00:00"
     },
     {
       "id": "stepfun-ai/step-5-preview",
@@ -422,7 +422,7 @@
       "catalog_url": "https://build.nvidia.com/stepfun-ai/step-5-preview",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523494+00:00"
+      "last_updated": "2026-12-26T09:15:31.942879+00:00"
     },
     {
       "id": "z-ai/glm-5.3-flash",
@@ -447,7 +447,7 @@
       "catalog_url": "https://build.nvidia.com/z-ai/glm-5.3-flash",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523507+00:00"
+      "last_updated": "2026-12-26T09:15:31.942899+00:00"
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -470,7 +470,7 @@
       "catalog_url": "https://build.nvidia.com/google/gemma-3-4b-it",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523383+00:00"
+      "last_updated": "2026-12-26T09:15:31.942702+00:00"
     },
     {
       "id": "nvidia/ai-synthetic-video-detector",
@@ -491,7 +491,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/ai-synthetic-video-detector",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523397+00:00"
+      "last_updated": "2026-12-26T09:15:31.942727+00:00"
     },
     {
       "id": "nvidia/embed-qa-4",
@@ -513,7 +513,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/embed-qa-4",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523412+00:00"
+      "last_updated": "2026-12-26T09:15:31.942749+00:00"
     },
     {
       "id": "nvidia/ising-calibration-1.5-31b",
@@ -537,7 +537,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/ising-calibration-1.5-31b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523417+00:00"
+      "last_updated": "2026-12-26T09:15:31.942756+00:00"
     },
     {
       "id": "nvidia/llama-3.1-nemoguard-8b-topic-control",
@@ -559,7 +559,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/llama-3.1-nemoguard-8b-topic-control",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523422+00:00"
+      "last_updated": "2026-12-26T09:15:31.942764+00:00"
     },
     {
       "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
@@ -581,7 +581,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523426+00:00"
+      "last_updated": "2026-12-26T09:15:31.942771+00:00"
     },
     {
       "id": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
@@ -604,7 +604,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523429+00:00"
+      "last_updated": "2026-12-26T09:15:31.942777+00:00"
     },
     {
       "id": "nvidia/llama-3.2-nv-embedqa-1b-v1",
@@ -626,7 +626,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/llama-3.2-nv-embedqa-1b-v1",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523433+00:00"
+      "last_updated": "2026-12-26T09:15:31.942782+00:00"
     },
     {
       "id": "nvidia/nemotron-3.5-decision-8b",
@@ -646,7 +646,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523448+00:00"
+      "last_updated": "2026-12-26T09:15:31.942805+00:00"
     },
     {
       "id": "nvidia/nv-embedqa-mistral-7b-v2",
@@ -668,7 +668,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nv-embedqa-mistral-7b-v2",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523469+00:00"
+      "last_updated": "2026-12-26T09:15:31.942839+00:00"
     },
     {
       "id": "nvidia/nvclip",
@@ -691,7 +691,7 @@
       "catalog_url": "https://build.nvidia.com/nvidia/nvclip",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523472+00:00"
+      "last_updated": "2026-12-26T09:15:31.942844+00:00"
     },
     {
       "id": "perplexity-ai/pplx-decider-v1.3",
@@ -711,7 +711,7 @@
       "catalog_url": "https://build.nvidia.com/perplexity-ai/pplx-decider-v1.3",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523480+00:00"
+      "last_updated": "2026-12-26T09:15:31.942856+00:00"
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -736,7 +736,7 @@
       "catalog_url": "https://build.nvidia.com/qwen/qwen4-35b-a3b",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523488+00:00"
+      "last_updated": "2026-12-26T09:15:31.942868+00:00"
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -756,7 +756,7 @@
       "catalog_url": "https://build.nvidia.com/thinkingmachines/inkling-2-mini",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523500+00:00"
+      "last_updated": "2026-12-26T09:15:31.942889+00:00"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -776,7 +776,7 @@
       "catalog_url": "https://build.nvidia.com/thinkingmachines/inkling-2-small",
       "deprecated": null,
       "deprecation_date": null,
-      "last_updated": "2026-12-25T09:41:24.523504+00:00"
+      "last_updated": "2026-12-26T09:15:31.942894+00:00"
     }
   ]
 }
